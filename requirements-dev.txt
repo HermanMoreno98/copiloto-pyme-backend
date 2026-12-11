@@ -1,0 +1,8 @@
+-r requirements.txt
+
+# Pruebas y calidad de código
+pytest==8.4.2
+ruff==0.14.0
+
+# Generación de facturas PDF sintéticas para la demo (scripts/generar_facturas_demo.py)
+reportlab==4.4.4

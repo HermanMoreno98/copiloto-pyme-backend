@@ -1,0 +1,47 @@
+[
+  {
+    "ruc": "20999999975",
+    "razon_social": "Panificadora Santa Rosa del Norte E.I.R.L.",
+    "sector": "Panadería y alimentos",
+    "clasificacion": "Normal",
+    "cliente_desde": "2022-03-15",
+    "fecha_ultima_evaluacion": "2026-01-20",
+    "cuotas_vigentes": 0.0,
+    "oferta_vigente": {
+      "producto": "Préstamo Capital de Trabajo Pyme",
+      "monto": 5000.0,
+      "plazo_meses": 24
+    },
+    "ruc_relacionados": []
+  },
+  {
+    "ruc": "20999999967",
+    "razon_social": "Textiles Huancaya S.A.C.",
+    "sector": "Textil y confección",
+    "clasificacion": "CPP",
+    "cliente_desde": "2021-06-01",
+    "fecha_ultima_evaluacion": "2026-02-10",
+    "cuotas_vigentes": 1200.0,
+    "oferta_vigente": {
+      "producto": "Línea Revolvente Pyme",
+      "monto": 20000.0,
+      "plazo_meses": 24
+    },
+    "ruc_relacionados": []
+  },
+  {
+    "ruc": "20999999983",
+    "razon_social": "Comercial Altiplano S.A.C.",
+    "sector": "Comercio minorista",
+    "clasificacion": "Deficiente",
+    "cliente_desde": "2020-09-10",
+    "fecha_ultima_evaluacion": "2025-12-01",
+    "cuotas_vigentes": 3500.0,
+    "oferta_vigente": {
+      "producto": "Préstamo Capital de Trabajo Pyme",
+      "monto": 15000.0,
+      "plazo_meses": 12
+    },
+    "ruc_relacionados": []
+  }
+]

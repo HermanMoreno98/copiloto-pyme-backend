@@ -1,0 +1,20 @@
+[project]
+name = "copiloto-pyme-backend"
+version = "1.0.0"
+description = "API del Copiloto de Oferta Crediticia Pyme (Banco Andino del Pacífico, entidad ficticia)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 135
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.flake8-bugbear]
+# Forma estándar de FastAPI para declarar dependencias y parámetros de ruta.
+extend-immutable-calls = ["fastapi.Depends", "fastapi.Path", "fastapi.File"]

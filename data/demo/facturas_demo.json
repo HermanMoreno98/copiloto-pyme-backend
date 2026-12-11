@@ -1,0 +1,175 @@
+[
+  {
+    "numero": "F002-00001206",
+    "ruc_emisor": "20999999967",
+    "emisor": "Textiles Huancaya S.A.C.",
+    "ruc_cliente": "20999999932",
+    "cliente": "Tiendas Moda Andina S.A.C.",
+    "fecha_emision": "2026-08-18",
+    "moneda": "PEN",
+    "items": [
+      14400.0,
+      10200.0,
+      3200.0
+    ],
+    "subtotal": 27800.0,
+    "igv": 5004.0,
+    "total": 32804.0,
+    "confianza": {
+      "VendorTaxId": 0.983,
+      "InvoiceDate": 0.984,
+      "SubTotal": 0.969,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.413
+    },
+    "fuente": "Factura_20999999967_F002-00001206.pdf"
+  },
+  {
+    "numero": "F002-00001231",
+    "ruc_emisor": "20999999967",
+    "emisor": "Textiles Huancaya S.A.C.",
+    "ruc_cliente": "",
+    "cliente": "Andes Apparel Trading LLC",
+    "fecha_emision": "2026-09-14",
+    "moneda": "USD",
+    "items": [
+      18720.0,
+      12480.0
+    ],
+    "subtotal": 31200.0,
+    "igv": 0.0,
+    "total": 31200.0,
+    "confianza": {
+      "VendorTaxId": 0.942,
+      "InvoiceDate": 0.966,
+      "SubTotal": 0.81,
+      "TotalTax": 0.937,
+      "InvoiceTotal": 0.649
+    },
+    "fuente": "Factura_20999999967_F002-00001231.pdf"
+  },
+  {
+    "numero": "F002-00001257",
+    "ruc_emisor": "20999999967",
+    "emisor": "Textiles Huancaya S.A.C.",
+    "ruc_cliente": "20999999932",
+    "cliente": "Tiendas Moda Andina S.A.C.",
+    "fecha_emision": "2026-10-09",
+    "moneda": "PEN",
+    "items": [
+      17460.0,
+      13640.0,
+      3104.0
+    ],
+    "subtotal": 34204.0,
+    "igv": 6156.72,
+    "total": 40360.72,
+    "confianza": {
+      "VendorTaxId": 0.975,
+      "InvoiceDate": 0.976,
+      "SubTotal": 0.954,
+      "TotalTax": 0.939,
+      "InvoiceTotal": 0.416
+    },
+    "fuente": "Factura_20999999967_F002-00001257.pdf"
+  },
+  {
+    "numero": "E001-00000412",
+    "ruc_emisor": "20999999975",
+    "emisor": "Panificadora Santa Rosa del Norte E.I.R.L.",
+    "ruc_cliente": "20999999959",
+    "cliente": "Hotel Mirador del Rímac S.A.",
+    "fecha_emision": "2026-08-05",
+    "moneda": "PEN",
+    "items": [
+      2160.0,
+      1980.0,
+      1330.0
+    ],
+    "subtotal": 5470.0,
+    "igv": 984.6,
+    "total": 6454.6,
+    "confianza": {
+      "VendorTaxId": 0.962,
+      "InvoiceDate": 0.938,
+      "SubTotal": 0.946,
+      "TotalTax": 0.94,
+      "InvoiceTotal": 0.926
+    },
+    "fuente": "Factura_20999999975_E001-00000412.pdf"
+  },
+  {
+    "numero": "E001-00000438",
+    "ruc_emisor": "20999999975",
+    "emisor": "Panificadora Santa Rosa del Norte E.I.R.L.",
+    "ruc_cliente": "20999999959",
+    "cliente": "Hotel Mirador del Rímac S.A.",
+    "fecha_emision": "2026-09-03",
+    "moneda": "PEN",
+    "items": [
+      2430.0,
+      2310.0,
+      1520.0
+    ],
+    "subtotal": 6260.0,
+    "igv": 1126.8,
+    "total": 7386.8,
+    "confianza": {
+      "VendorTaxId": 0.969,
+      "InvoiceDate": 0.966,
+      "SubTotal": 0.949,
+      "TotalTax": 0.941,
+      "InvoiceTotal": 0.926
+    },
+    "fuente": "Factura_20999999975_E001-00000438.pdf"
+  },
+  {
+    "numero": "E001-00000455",
+    "ruc_emisor": "20999999975",
+    "emisor": "Panificadora Santa Rosa del Norte E.I.R.L.",
+    "ruc_cliente": "20999999940",
+    "cliente": "Restaurante El Fogón Criollo S.R.L.",
+    "fecha_emision": "2026-09-22",
+    "moneda": "PEN",
+    "items": [
+      1200.0,
+      608.0
+    ],
+    "subtotal": 1808.0,
+    "igv": 325.44,
+    "total": 2133.44,
+    "confianza": {
+      "VendorTaxId": 0.963,
+      "InvoiceDate": 0.938,
+      "SubTotal": 0.945,
+      "TotalTax": 0.943,
+      "InvoiceTotal": 0.938
+    },
+    "fuente": "Factura_20999999975_E001-00000455.pdf"
+  },
+  {
+    "numero": "E001-00000471",
+    "ruc_emisor": "20999999975",
+    "emisor": "Panificadora Santa Rosa del Norte E.I.R.L.",
+    "ruc_cliente": "20999999959",
+    "cliente": "Hotel Mirador del Rímac S.A.",
+    "fecha_emision": "2026-10-06",
+    "moneda": "PEN",
+    "items": [
+      2368.0,
+      2254.0,
+      1176.0
+    ],
+    "subtotal": 5798.0,
+    "igv": 1043.64,
+    "total": 6841.64,
+    "confianza": {
+      "VendorTaxId": 0.966,
+      "InvoiceDate": 0.954,
+      "SubTotal": 0.948,
+      "TotalTax": 0.939,
+      "InvoiceTotal": 0.923
+    },
+    "fuente": "Factura_20999999975_E001-00000471.pdf"
+  }
+]

@@ -1,0 +1,268 @@
+[
+  {
+    "id": "factura_E001-00000412_chunk1",
+    "texto": "Factura electrónica E001-00000412 (documento sintético).\nEmisor: Panificadora Santa Rosa del Norte E.I.R.L., RUC 20999999975.\nCliente: Hotel Mirador del Rímac S.A., RUC 20999999959.\nFecha de emisión: 2026-08-05. Fecha de vencimiento: 2026-09-04.\nForma de pago: Crédito a 30 días. Orden de compra: OC-HTL-0931.\nMoneda: PEN.\nÍtems:\n- Pan francés (ciento): 120 x 18.00 PEN = 2,160.00 PEN\n- Croissant de mantequilla: 900 x 2.20 PEN = 1,980.00 PEN\n- Torta de chocolate 24 porciones: 14 x 95.00 PEN = 1,330.00 PEN\nValor de venta sin IGV (SubTotal): 5,470.00 PEN. IGV: 984.60 PEN. Importe total: 6,454.60 PEN.",
+    "metadata": {
+      "total": 6454.6,
+      "moneda": "PEN",
+      "ruc_emisor": "20999999975",
+      "cliente": "Hotel Mirador del Rímac S.A.",
+      "fecha_emision": "2026-08-05",
+      "numero_chunk": 1,
+      "documento_id": "E001-00000412",
+      "emisor": "Panificadora Santa Rosa del Norte E.I.R.L.",
+      "ruc_cliente": "20999999959",
+      "categoria": "facturas",
+      "seccion": "Factura completa",
+      "pagina": 1,
+      "tipo_documento": "factura_electronica",
+      "titulo": "Factura E001-00000412 — Panificadora Santa Rosa del Norte E.I.R.L.",
+      "fuente": "Factura_20999999975_E001-00000412.pdf",
+      "periodo": "2026-08"
+    }
+  },
+  {
+    "id": "factura_E001-00000438_chunk1",
+    "texto": "Factura electrónica E001-00000438 (documento sintético).\nEmisor: Panificadora Santa Rosa del Norte E.I.R.L., RUC 20999999975.\nCliente: Hotel Mirador del Rímac S.A., RUC 20999999959.\nFecha de emisión: 2026-09-03. Fecha de vencimiento: 2026-10-03.\nForma de pago: Crédito a 30 días. Orden de compra: OC-HTL-0977.\nMoneda: PEN.\nÍtems:\n- Pan francés (ciento): 135 x 18.00 PEN = 2,430.00 PEN\n- Croissant de mantequilla: 1050 x 2.20 PEN = 2,310.00 PEN\n- Torta de chocolate 24 porciones: 16 x 95.00 PEN = 1,520.00 PEN\nValor de venta sin IGV (SubTotal): 6,260.00 PEN. IGV: 1,126.80 PEN. Importe total: 7,386.80 PEN.",
+    "metadata": {
+      "fuente": "Factura_20999999975_E001-00000438.pdf",
+      "tipo_documento": "factura_electronica",
+      "categoria": "facturas",
+      "titulo": "Factura E001-00000438 — Panificadora Santa Rosa del Norte E.I.R.L.",
+      "periodo": "2026-09",
+      "numero_chunk": 1,
+      "fecha_emision": "2026-09-03",
+      "ruc_cliente": "20999999959",
+      "ruc_emisor": "20999999975",
+      "cliente": "Hotel Mirador del Rímac S.A.",
+      "moneda": "PEN",
+      "pagina": 1,
+      "documento_id": "E001-00000438",
+      "seccion": "Factura completa",
+      "total": 7386.8,
+      "emisor": "Panificadora Santa Rosa del Norte E.I.R.L."
+    }
+  },
+  {
+    "id": "factura_E001-00000455_chunk1",
+    "texto": "Factura electrónica E001-00000455 (documento sintético).\nEmisor: Panificadora Santa Rosa del Norte E.I.R.L., RUC 20999999975.\nCliente: Restaurante El Fogón Criollo S.R.L., RUC 20999999940.\nFecha de emisión: 2026-09-22. Fecha de vencimiento: 2026-09-22.\nForma de pago: Contado. Orden de compra: no indicada.\nMoneda: PEN.\nÍtems:\n- Pan de molde integral: 160 x 7.50 PEN = 1,200.00 PEN\n- Pan ciabatta: 400 x 1.60 PEN = 608.00 PEN\nValor de venta sin IGV (SubTotal): 1,808.00 PEN. IGV: 325.44 PEN. Importe total: 2,133.44 PEN.",
+    "metadata": {
+      "pagina": 1,
+      "periodo": "2026-09",
+      "titulo": "Factura E001-00000455 — Panificadora Santa Rosa del Norte E.I.R.L.",
+      "ruc_emisor": "20999999975",
+      "documento_id": "E001-00000455",
+      "moneda": "PEN",
+      "seccion": "Factura completa",
+      "numero_chunk": 1,
+      "cliente": "Restaurante El Fogón Criollo S.R.L.",
+      "tipo_documento": "factura_electronica",
+      "fuente": "Factura_20999999975_E001-00000455.pdf",
+      "fecha_emision": "2026-09-22",
+      "ruc_cliente": "20999999940",
+      "emisor": "Panificadora Santa Rosa del Norte E.I.R.L.",
+      "total": 2133.44,
+      "categoria": "facturas"
+    }
+  },
+  {
+    "id": "factura_E001-00000471_chunk1",
+    "texto": "Factura electrónica E001-00000471 (documento sintético).\nEmisor: Panificadora Santa Rosa del Norte E.I.R.L., RUC 20999999975.\nCliente: Hotel Mirador del Rímac S.A., RUC 20999999959.\nFecha de emisión: 2026-10-06. Fecha de vencimiento: 2026-11-05.\nForma de pago: Crédito a 30 días. Orden de compra: OC-HTL-1014.\nMoneda: PEN.\nÍtems:\n- Pan francés (ciento): 128 x 18.50 PEN = 2,368.00 PEN\n- Croissant de mantequilla: 980 x 2.30 PEN = 2,254.00 PEN\n- Torta de chocolate 24 porciones: 12 x 98.00 PEN = 1,176.00 PEN\nValor de venta sin IGV (SubTotal): 5,798.00 PEN. IGV: 1,043.64 PEN. Importe total: 6,841.64 PEN.",
+    "metadata": {
+      "seccion": "Factura completa",
+      "categoria": "facturas",
+      "ruc_emisor": "20999999975",
+      "numero_chunk": 1,
+      "pagina": 1,
+      "emisor": "Panificadora Santa Rosa del Norte E.I.R.L.",
+      "ruc_cliente": "20999999959",
+      "tipo_documento": "factura_electronica",
+      "fuente": "Factura_20999999975_E001-00000471.pdf",
+      "moneda": "PEN",
+      "total": 6841.64,
+      "cliente": "Hotel Mirador del Rímac S.A.",
+      "titulo": "Factura E001-00000471 — Panificadora Santa Rosa del Norte E.I.R.L.",
+      "periodo": "2026-10",
+      "fecha_emision": "2026-10-06",
+      "documento_id": "E001-00000471"
+    }
+  },
+  {
+    "id": "factura_F002-00001206_chunk1",
+    "texto": "Factura electrónica F002-00001206 (documento sintético).\nEmisor: Textiles Huancaya S.A.C., RUC 20999999967.\nCliente: Tiendas Moda Andina S.A.C., RUC 20999999932.\nFecha de emisión: 2026-08-18. Fecha de vencimiento: 2026-10-17.\nForma de pago: Crédito a 60 días. Orden de compra: OC-RT-55102.\nMoneda: PEN.\nÍtems:\n- Polo de algodón pima, cuello redondo: 600 x 24.00 PEN = 14,400.00 PEN\n- Polo de algodón pima, cuello V: 400 x 25.50 PEN = 10,200.00 PEN\n- Estampado serigráfico a 2 colores: 1000 x 3.20 PEN = 3,200.00 PEN\nValor de venta sin IGV (SubTotal): 27,800.00 PEN. IGV: 5,004.00 PEN. Importe total: 32,804.00 PEN.",
+    "metadata": {
+      "tipo_documento": "factura_electronica",
+      "periodo": "2026-08",
+      "fecha_emision": "2026-08-18",
+      "moneda": "PEN",
+      "emisor": "Textiles Huancaya S.A.C.",
+      "seccion": "Factura completa",
+      "pagina": 1,
+      "fuente": "Factura_20999999967_F002-00001206.pdf",
+      "categoria": "facturas",
+      "titulo": "Factura F002-00001206 — Textiles Huancaya S.A.C.",
+      "cliente": "Tiendas Moda Andina S.A.C.",
+      "total": 32804.0,
+      "ruc_emisor": "20999999967",
+      "ruc_cliente": "20999999932",
+      "numero_chunk": 1,
+      "documento_id": "F002-00001206"
+    }
+  },
+  {
+    "id": "factura_F002-00001231_chunk1",
+    "texto": "Factura electrónica F002-00001231 (documento sintético).\nEmisor: Textiles Huancaya S.A.C., RUC 20999999967.\nCliente: Andes Apparel Trading LLC, RUC no indicado en la factura.\nFecha de emisión: 2026-09-14. Fecha de vencimiento: 2026-10-14.\nForma de pago: Crédito a 30 días. Orden de compra: PO-77341.\nMoneda: USD.\nÍtems:\n- Polo de algodón pima, cuello redondo - exportación: 2400 x 7.80 USD = 18,720.00 USD\n- Polo de algodón pima, manga larga - exportación: 1200 x 10.40 USD = 12,480.00 USD\nValor de venta sin IGV (SubTotal): 31,200.00 USD. IGV: 0.00 USD. Importe total: 31,200.00 USD.",
+    "metadata": {
+      "numero_chunk": 1,
+      "moneda": "USD",
+      "fuente": "Factura_20999999967_F002-00001231.pdf",
+      "ruc_emisor": "20999999967",
+      "ruc_cliente": "",
+      "documento_id": "F002-00001231",
+      "tipo_documento": "factura_electronica",
+      "emisor": "Textiles Huancaya S.A.C.",
+      "seccion": "Factura completa",
+      "titulo": "Factura F002-00001231 — Textiles Huancaya S.A.C.",
+      "categoria": "facturas",
+      "periodo": "2026-09",
+      "fecha_emision": "2026-09-14",
+      "cliente": "Andes Apparel Trading LLC",
+      "pagina": 1,
+      "total": 31200.0
+    }
+  },
+  {
+    "id": "factura_F002-00001257_chunk1",
+    "texto": "Factura electrónica F002-00001257 (documento sintético).\nEmisor: Textiles Huancaya S.A.C., RUC 20999999967.\nCliente: Tiendas Moda Andina S.A.C., RUC 20999999932.\nFecha de emisión: 2026-10-09. Fecha de vencimiento: 2026-12-08.\nForma de pago: Crédito a 60 días. Orden de compra: OC-RT-55388.\nMoneda: PEN.\nÍtems:\n- Polo de algodón pima, cuello redondo: 750 x 24.00 PEN = 17,460.00 PEN\n- Casaca polar con cierre: 220 x 62.00 PEN = 13,640.00 PEN\n- Estampado serigráfico a 2 colores: 970 x 3.20 PEN = 3,104.00 PEN\nValor de venta sin IGV (SubTotal): 34,204.00 PEN. IGV: 6,156.72 PEN. Importe total: 40,360.72 PEN.",
+    "metadata": {
+      "tipo_documento": "factura_electronica",
+      "documento_id": "F002-00001257",
+      "categoria": "facturas",
+      "fecha_emision": "2026-10-09",
+      "pagina": 1,
+      "cliente": "Tiendas Moda Andina S.A.C.",
+      "emisor": "Textiles Huancaya S.A.C.",
+      "periodo": "2026-10",
+      "numero_chunk": 1,
+      "titulo": "Factura F002-00001257 — Textiles Huancaya S.A.C.",
+      "ruc_cliente": "20999999932",
+      "total": 40360.72,
+      "seccion": "Factura completa",
+      "ruc_emisor": "20999999967",
+      "moneda": "PEN",
+      "fuente": "Factura_20999999967_F002-00001257.pdf"
+    }
+  },
+  {
+    "id": "pol-cre-pyme-022_sec00_chunk1",
+    "texto": "Documento: POL-CRE-PYME-022 · Política de actualización de la oferta crediticia pyme con facturas recientes (Banco Andino del Pacífico, documento sintético)\nSección: Política de actualización de la oferta crediticia pyme con facturas recientes (página 1)\n\n| Código / vigencia | POL-CRE-PYME-022 · vigente desde 01/10/2026 |\n| --- | --- |\n| Área responsable | Gerencia de Riesgos Pyme |\n| Aplica a | Préstamo Capital de Trabajo Pyme y Línea Revolvente Pyme |",
+    "metadata": {
+      "numero_chunk": 1,
+      "fuente": "Politica_Oferta_Pyme_Facturas_BAP.pdf",
+      "categoria": "politica",
+      "pagina": 1,
+      "titulo": "Política de actualización de la oferta crediticia pyme con facturas recientes",
+      "tipo_documento": "politica_credito",
+      "documento_id": "POL-CRE-PYME-022",
+      "seccion": "Política de actualización de la oferta crediticia pyme con facturas recientes"
+    }
+  },
+  {
+    "id": "pol-cre-pyme-022_sec01_chunk1",
+    "texto": "Documento: POL-CRE-PYME-022 · Política de actualización de la oferta crediticia pyme con facturas recientes (Banco Andino del Pacífico, documento sintético)\nSección: 1. Objetivo (página 1)\n\nLa oferta preaprobada de cada cliente pyme se calcula con la información disponible en el banco (último estado financiero, ingresos declarados o comportamiento de pagos), que puede estar desactualizada. Esta política define cómo usar las facturas electrónicas emitidas por el cliente para recalcular su capacidad de pago y, si corresponde, proponer una mejora de la oferta. La propuesta nunca se comunica al cliente como aprobación definitiva.",
+    "metadata": {
+      "fuente": "Politica_Oferta_Pyme_Facturas_BAP.pdf",
+      "numero_chunk": 2,
+      "documento_id": "POL-CRE-PYME-022",
+      "tipo_documento": "politica_credito",
+      "categoria": "politica",
+      "seccion": "1. Objetivo",
+      "titulo": "Política de actualización de la oferta crediticia pyme con facturas recientes",
+      "pagina": 1
+    }
+  },
+  {
+    "id": "pol-cre-pyme-022_sec02_chunk1",
+    "texto": "Documento: POL-CRE-PYME-022 · Política de actualización de la oferta crediticia pyme con facturas recientes (Banco Andino del Pacífico, documento sintético)\nSección: 2. Requisitos para la reevaluación (página 1)\n\n| Requisito | Condición |\n| --- | --- |\n| Clasificación del cliente en el sistema financiero | Normal o CPP. Si es Deficiente, Dudoso o Pérdida, no se reevalúa. |\n| Antigüedad como cliente del banco | Al menos 12 meses. |\n| Información vigente desactualizada | La última evaluación tiene más de 6 meses, o el cliente sustenta ventas mayores a las registradas. |\n| Facturas presentadas | Mínimo 3 facturas válidas que cubran al menos 3 meses calendario distintos dentro de los últimos 6 meses. |",
+    "metadata": {
+      "categoria": "politica",
+      "seccion": "2. Requisitos para la reevaluación",
+      "tipo_documento": "politica_credito",
+      "numero_chunk": 3,
+      "titulo": "Política de actualización de la oferta crediticia pyme con facturas recientes",
+      "pagina": 1,
+      "fuente": "Politica_Oferta_Pyme_Facturas_BAP.pdf",
+      "documento_id": "POL-CRE-PYME-022"
+    }
+  },
+  {
+    "id": "pol-cre-pyme-022_sec03_chunk1",
+    "texto": "Documento: POL-CRE-PYME-022 · Política de actualización de la oferta crediticia pyme con facturas recientes (Banco Andino del Pacífico, documento sintético)\nSección: 3. Validación de cada factura (página 1)\n\nCada factura se procesa con Document Intelligence (modelo prebuilt-invoice) y solo se considera válida si cumple todas las reglas siguientes. Las facturas que no las cumplan se excluyen del cálculo y se informa el motivo.\n\n| Regla | Campo extraído | Criterio |\n| --- | --- | --- |\n| V1 Emisor | VendorTaxId | Debe ser igual al RUC del cliente evaluado. Facturas recibidas (compras) no sustentan ingresos. |\n| V2 Antigüedad | InvoiceDate | Dentro de los últimos 6 meses respecto de la fecha de evaluación y nunca posterior a ella. |\n| V3 Aritmética | Items, SubTotal, TotalTax, InvoiceTotal | La suma de ítems debe igualar el SubTotal y SubTotal + IGV debe igualar el total (tolerancia S/ 1.00). |\n| V4 Duplicados | InvoiceId | Un mismo número de serie y correlativo cuenta una sola vez. |\n| V5 Partes relacionadas | CustomerTaxId | No cuentan las ventas a empresas del mismo grupo económico o con accionistas comunes. |\n| V6 Moneda | CurrencyCode | PEN o USD. Los montos en USD se convierten con el tipo de cambio de compra del día de evaluación, consultado en la herramienta de tipo de cambio. |\n| V7 Confianza | confidence | Si un campo de V1 a V3 tiene confianza menor a 0.80, se solicita al especialista confirmar el valor antes de usarlo. |",
+    "metadata": {
+      "documento_id": "POL-CRE-PYME-022",
+      "tipo_documento": "politica_credito",
+      "numero_chunk": 4,
+      "titulo": "Política de actualización de la oferta crediticia pyme con facturas recientes",
+      "fuente": "Politica_Oferta_Pyme_Facturas_BAP.pdf",
+      "pagina": 1,
+      "seccion": "3. Validación de cada factura",
+      "categoria": "politica"
+    }
+  },
+  {
+    "id": "pol-cre-pyme-022_sec04_chunk1",
+    "texto": "Documento: POL-CRE-PYME-022 · Política de actualización de la oferta crediticia pyme con facturas recientes (Banco Andino del Pacífico, documento sintético)\nSección: 4. Cálculo de la capacidad de pago (página 1)\n\nPaso 1 - Ingreso mensual sustentado (IMS). Suma del valor de venta sin IGV de las facturas válidas, dividida entre el número de meses calendario con facturas (mínimo 3). El IGV no es ingreso del cliente.\n\nPaso 2 - Ajuste por concentración. Si un solo comprador explica más del 60% de las ventas sustentadas, el IMS se reduce en 20%.\n\nPaso 3 - Flujo disponible mensual. IMS ajustado x margen operativo de referencia del sector (tabla 4.1).\n\nPaso 4 - Cuota máxima. 45% del flujo disponible, menos las cuotas vigentes del cliente en todo el sistema financiero (dato del perfil del cliente).\n\nPaso 5 - Monto máximo. Cuota máxima x factor de plazo de la tabla 4.2 (calculado con una TEA de referencia de 28%). La TEA final de la oferta la define el tarifario vigente, no esta tabla.\n\nTabla 4.1 - Margen operativo\n\n| Sector (CIIU agrupado) | Margen |\n| --- | --- |\n| Panadería y alimentos | 14% |\n| Textil y confección | 11% |\n| Comercio minorista | 8% |\n| Servicios profesionales | 18% |\n| Transporte | 10% |\n\nTabla 4.2 - Factor de plazo\n\n| Plazo | Factor |\n| --- | --- |\n| 6 meses | 5.59 |\n| 12 meses | 10.52 |\n| 18 meses | 14.89 |\n| 24 meses | 18.75 |\n| 36 meses | 25.17 |",
+    "metadata": {
+      "numero_chunk": 5,
+      "pagina": 1,
+      "documento_id": "POL-CRE-PYME-022",
+      "tipo_documento": "politica_credito",
+      "fuente": "Politica_Oferta_Pyme_Facturas_BAP.pdf",
+      "seccion": "4. Cálculo de la capacidad de pago",
+      "categoria": "politica",
+      "titulo": "Política de actualización de la oferta crediticia pyme con facturas recientes"
+    }
+  },
+  {
+    "id": "pol-cre-pyme-022_sec05_chunk1",
+    "texto": "Documento: POL-CRE-PYME-022 · Política de actualización de la oferta crediticia pyme con facturas recientes (Banco Andino del Pacífico, documento sintético)\nSección: 5. Decisión sobre la oferta (página 2)\n\n| Resultado del cálculo frente a la oferta vigente | Acción del agente |\n| --- | --- |\n| Monto calculado menor o igual a la oferta vigente | Mantener la oferta vigente. No se reduce por esta vía; informar que las facturas no mejoran la oferta. |\n| Mejora de hasta +50% | Proponer la nueva oferta como mejora automática, sujeta a la firma del contrato. |\n| Mejora entre +50% y +150% | Proponer y derivar a un analista de Riesgos Pyme para aprobación (48 horas hábiles). |\n| Mejora mayor a +150% o monto mayor a S/ 300,000 | No proponer monto. Derivar al Comité de Créditos Pyme. |\n| Cliente con clasificación CPP | La mejora máxima es +25%, cualquiera sea el resultado del cálculo. |",
+    "metadata": {
+      "tipo_documento": "politica_credito",
+      "categoria": "politica",
+      "documento_id": "POL-CRE-PYME-022",
+      "titulo": "Política de actualización de la oferta crediticia pyme con facturas recientes",
+      "seccion": "5. Decisión sobre la oferta",
+      "fuente": "Politica_Oferta_Pyme_Facturas_BAP.pdf",
+      "pagina": 2,
+      "numero_chunk": 6
+    }
+  },
+  {
+    "id": "pol-cre-pyme-022_sec06_chunk1",
+    "texto": "Documento: POL-CRE-PYME-022 · Política de actualización de la oferta crediticia pyme con facturas recientes (Banco Andino del Pacífico, documento sintético)\nSección: 6. Señales de alerta y límites del agente (página 2)\n\nEl agente debe detener la propuesta y escalar a Riesgos si detecta: facturas con fecha futura, el mismo número de factura con montos distintos, saltos de ventas mayores a 3 veces el promedio del mes anterior, o facturas cuyo emisor no coincide con el cliente. El agente no aprueba créditos, no modifica tasas y no usa ingresos que el cliente no haya sustentado con documentos. Si falta un dato del perfil (clasificación, cuotas vigentes o sector), debe pedirlo antes de calcular.",
+    "metadata": {
+      "fuente": "Politica_Oferta_Pyme_Facturas_BAP.pdf",
+      "tipo_documento": "politica_credito",
+      "numero_chunk": 7,
+      "seccion": "6. Señales de alerta y límites del agente",
+      "documento_id": "POL-CRE-PYME-022",
+      "pagina": 2,
+      "categoria": "politica",
+      "titulo": "Política de actualización de la oferta crediticia pyme con facturas recientes"
+    }
+  },
+  {
+    "id": "pol-cre-pyme-022_sec07_chunk1",
+    "texto": "Documento: POL-CRE-PYME-022 · Política de actualización de la oferta crediticia pyme con facturas recientes (Banco Andino del Pacífico, documento sintético)\nSección: 7. Ejemplo resuelto (fecha de evaluación: 05/11/2026) (página 3)\n\nCliente: Panificadora Santa Rosa del Norte E.I.R.L. (RUC 20999999975), sector Panadería y alimentos, clasificación Normal, cliente desde 2022, sin cuotas vigentes. Oferta vigente: S/ 5,000.00 a 24 meses, calculada en enero de 2026 con ingresos declarados.\n\n| Concepto | Cálculo | Resultado |\n| --- | --- | --- |\n| Facturas válidas | 4 facturas en 3 meses (ago-oct 2026) | Cumple |\n| Ventas sustentadas | Suma del valor de venta sin IGV | S/ 19,336.00 |\n| IMS | S/ 19,336.00 + 3 | S/ 6,445.33 |\n| Concentración | Hotel Mirador del Rímac S.A .: S/ 17,528.00 = 90.6% de las ventas | Aplica ajuste |\n| IMS ajustado | S/ 6,445.33 × 0.80 | S/ 5,156.26 |\n| Flujo disponible | S/ 5,156.26 x 14% | S/ 721.88 |\n| Cuota máxima | S/ 721.88 × 45% - S/0.00 | S/ 324.85 |\n| Monto máximo a 24 meses | S/ 324.85 x 18.75 | S/ 6,090 |\n| Variación frente a la oferta vigente | S/ 6,090 + S/ 5,000.00 - 1 | +21.8% |\n\nDecisión: la mejora es de +21.8%, menor a +50%. El agente propone subir la oferta de S/ 5,000.00 a S/ 6,090 a 24 meses como mejora automática, citando las facturas utilizadas y la regla aplicada.",
+    "metadata": {
+      "documento_id": "POL-CRE-PYME-022",
+      "categoria": "politica",
+      "numero_chunk": 8,
+      "fuente": "Politica_Oferta_Pyme_Facturas_BAP.pdf",
+      "tipo_documento": "politica_credito",
+      "titulo": "Política de actualización de la oferta crediticia pyme con facturas recientes",
+      "seccion": "7. Ejemplo resuelto (fecha de evaluación: 05/11/2026)",
+      "pagina": 3
+    }
+  }
+]

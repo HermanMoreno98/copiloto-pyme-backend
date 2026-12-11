@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Cobertura y herramientas
+.coverage
+coverage/
+htmlcov/
+coverage.xml
+.mypy_cache/
+.pyright/
+
+# Python generado
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+
+# Datos locales y resultados generados
+almacen/
+evals/resultados/
+
+# Cobertura
+.coverage*
+
+# Entornos locales
+.env.*
+!.env.example
+.env
+
+# Logs
+*.log
+logs/
+
+.venv
