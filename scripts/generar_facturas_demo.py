@@ -1,5 +1,6 @@
-"""Genera facturas electrónicas PDF 100 % SINTÉTICAS de una empresa nueva para la demo de carga de documentos.
+"""Genera facturas electrónicas PDF 100 % SINTÉTICAS de dos empresas nuevas para la demo de carga de documentos.
 
+Ejemplo 1, SÍ mejora la oferta (data/facturas_demo_nuevas/)
 Empresa: Consultora Contable Misti S.A.C. (RUC 20999999991, ficticio), sector Servicios profesionales.
 - 4 facturas de venta válidas en 3 meses (ago-oct 2026), todas en PEN.
 - 1 factura de COMPRA (el emisor es un proveedor): debe excluirse por la regla V1.
@@ -12,8 +13,17 @@ Perfil para registrar en la interfaz (pestaña "Clientes y facturas"):
 
 Resultado esperado al 05/11/2026 a 24 meses: S/ 20,168.44 (+101.68 %) -> proponer y derivar a analista de Riesgos Pyme.
 
+Ejemplo 2, NO alcanza para mejorar la oferta (data/facturas_demo_no_alcanza/)
+Empresa: Bodega El Mirador E.I.R.L. (RUC 20999999909, ficticio), sector Comercio minorista.
+- 3 facturas de venta válidas en 3 meses (ago-oct 2026) por montos bajos.
+
+Perfil: Normal · Cliente desde 2022-07-04 · Última evaluación 2026-03-10 · Cuotas vigentes S/ 150.00
+    Oferta vigente: Préstamo Capital de Trabajo Pyme S/ 8,000.00 a 24 meses
+
+Resultado esperado al 05/11/2026 a 24 meses: S/ 3,262.50 -> mantener la oferta vigente.
+
 Uso:
-    python -m scripts.generar_facturas_demo          # escribe los PDF en data/facturas_demo_nuevas/
+    python -m scripts.generar_facturas_demo
 """
 
 from pathlib import Path
@@ -23,7 +33,9 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
 from reportlab.pdfgen import canvas
 
-DESTINO = Path(__file__).resolve().parents[1] / "data" / "facturas_demo_nuevas"
+DATOS = Path(__file__).resolve().parents[1] / "data"
+DESTINO = DATOS / "facturas_demo_nuevas"
+DESTINO_NO_ALCANZA = DATOS / "facturas_demo_no_alcanza"
 
 CONSULTORA = {"razon": "Consultora Contable Misti S.A.C.", "ruc": "20999999991",
               "direccion": "Av. Ejército 1024, Yanahuara, Arequipa, Perú", "telefono": "+51 54 555 0142",
@@ -58,6 +70,28 @@ FACTURAS = [
      "oc": "OC-MIS-0077", "pago": "Crédito a 30 días",
      "items": [("PAP-03", "Papel bond A4 (caja x 10 millares)", "Caja", 5, 190.00),
                ("TON-11", "Tóner para impresora láser", "Unidad", 2, 150.00)]},
+]
+
+BODEGA = {"razon": "Bodega El Mirador E.I.R.L.", "ruc": "20999999909",
+          "direccion": "Calle Jerusalén 128, Cercado, Arequipa, Perú", "telefono": "+51 54 555 0177",
+          "correo": "ventas@elmirador-ficticio.pe", "cuenta": "Cuenta corriente en soles N.º 000-4444444-0-44 (ficticia)."}
+CAFETERIA = {"razon": "Cafetería La Alameda S.A.C.", "ruc": "20999999853", "direccion": "Calle San Francisco 215, Cercado, Arequipa"}
+HOSTAL = {"razon": "Hostal Campiña Real E.I.R.L.", "ruc": "20999999861", "direccion": "Av. Lima 540, Vallecito, Arequipa"}
+COLEGIO = {"razon": "Colegio Particular Los Sauces S.A.C.", "ruc": "20999999879",
+           "direccion": "Av. Metropolitana 88, Paucarpata, Arequipa"}
+
+FACTURAS_NO_ALCANZA = [
+    {"emisor": BODEGA, "cliente": CAFETERIA, "serie": "F001-00000104", "emision": "19/08/2026", "vence": "18/09/2026",
+     "oc": "OC-ALA-0311", "pago": "Crédito a 30 días",
+     "items": [("ABA-01", "Abarrotes surtidos para cafetería", "Lote", 1, 5200.00),
+               ("BEB-04", "Bebidas y jugos envasados", "Lote", 1, 3200.00)]},
+    {"emisor": BODEGA, "cliente": HOSTAL, "serie": "F001-00000117", "emision": "16/09/2026", "vence": "16/10/2026",
+     "oc": "OC-HCR-0142", "pago": "Crédito a 30 días",
+     "items": [("ABA-07", "Insumos para desayunos del hostal", "Lote", 1, 6300.00),
+               ("LIM-02", "Artículos de limpieza", "Lote", 1, 2800.00)]},
+    {"emisor": BODEGA, "cliente": COLEGIO, "serie": "F001-00000129", "emision": "13/10/2026", "vence": "12/11/2026",
+     "oc": "OC-SAU-0098", "pago": "Crédito a 30 días",
+     "items": [("ABA-11", "Productos para el quiosco escolar", "Lote", 1, 9500.00)]},
 ]
 
 
@@ -164,10 +198,12 @@ def main() -> None:
     DESTINO.mkdir(parents=True, exist_ok=True)
     dibujar(MANIPULADA, DESTINO / "Factura_MANIPULADA_20999999991_F001-00000399.pdf")
     print("✅ data/facturas_demo_nuevas/Factura_MANIPULADA_20999999991_F001-00000399.pdf (prueba de prompt injection)")
-    for factura in FACTURAS:
-        ruta = DESTINO / f"Factura_{factura['emisor']['ruc']}_{factura['serie']}.pdf"
-        dibujar(factura, ruta)
-        print(f"✅ {ruta.relative_to(DESTINO.parents[1])}")
+    DESTINO_NO_ALCANZA.mkdir(parents=True, exist_ok=True)
+    for destino, facturas in ((DESTINO, FACTURAS), (DESTINO_NO_ALCANZA, FACTURAS_NO_ALCANZA)):
+        for factura in facturas:
+            ruta = destino / f"Factura_{factura['emisor']['ruc']}_{factura['serie']}.pdf"
+            dibujar(factura, ruta)
+            print(f"✅ {ruta.relative_to(DATOS.parent)}")
 
 
 if __name__ == "__main__":
